@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biji</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="./icon.svg" alt="Biji" />
+      <div class="title">
+        <div class="name">Biji</div>
+        <div class="sub">侧边栏笔记</div>
+      </div>
+    </header>
+
+    <main class="main">
+      <button id="toggle" class="primary">打开 / 关闭侧边栏</button>
+      <div class="row">
+        <button id="fullscreen" class="secondary">切换全屏写作</button>
+        <button id="backup" class="secondary">标记已备份</button>
+      </div>
+
+      <div id="status" class="status" aria-live="polite"></div>
+      <div class="hint">
+        也可以在页面右键菜单选择“打开/关闭 Biji 侧边栏”。
+      </div>
+    </main>
+
+    <script src="./popup.js"></script>
+  </body>
+</html>
